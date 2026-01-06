@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Gaming ROG",
+    "price": 15000000,
+    "category": "Elektronik",
+    "image": "/images/products/laptop-gaming.jpg",
+    "description": "Laptop gaming powerful dengan processor Intel Core i7 Gen 12, RTX 3060, RAM 16GB, dan SSD 512GB. Cocok untuk gaming dan produktivitas.",
+    "stock": 8,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "name": "Mouse Gaming RGB",
+    "price": 350000,
+    "category": "Aksesoris",
+    "image": "/images/products/mouse-gaming.jpg",
+    "description": "Mouse gaming ergonomis dengan sensor optik 16000 DPI, RGB lighting customizable, dan 8 tombol programmable.",
+    "stock": 25,
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Keyboard",
+    "price": 850000,
+    "category": "Aksesoris",
+    "image": "/images/products/keyboard-mechanical.jpg",
+    "description": "Keyboard mechanical dengan switch Cherry MX Blue, RGB per-key lighting, dan build quality premium.",
+    "stock": 15,
+    "rating": 4.7
+  },
+  {
+    "id": 4,
+    "name": "Monitor 4K UHD 27\"",
+    "price": 4500000,
+    "category": "Elektronik",
+    "image": "/images/products/monitor-4k.jpg",
+    "description": "Monitor 4K UHD 27 inch dengan IPS panel, 144Hz refresh rate, HDR400, dan color accuracy 99% sRGB.",
+    "stock": 12,
+    "rating": 4.9
+  },
+  {
+    "id": 5,
+    "name": "Headset Gaming 7.1",
+    "price": 650000,
+    "category": "Audio",
+    "image": "/images/products/headset-gaming.jpg",
+    "description": "Headset gaming dengan surround sound 7.1, microphone noise-cancelling, dan cushion memory foam yang nyaman.",
+    "stock": 20,
+    "rating": 4.6
+  },
+  {
+    "id": 6,
+    "name": "Webcam Full HD",
+    "price": 450000,
+    "category": "Aksesoris",
+    "image": "/images/products/webcam-hd.jpg",
+    "description": "Webcam 1080p Full HD dengan autofocus, dual microphone, dan low-light correction untuk video call berkualitas.",
+    "stock": 18,
+    "rating": 4.4
+  },
+  {
+    "id": 7,
+    "name": "SSD NVMe 1TB",
+    "price": 1200000,
+    "category": "Elektronik",
+    "image": "/images/products/ssd-nvme.jpg",
+    "description": "SSD NVMe Gen 4 dengan kecepatan baca 7000MB/s, write 5000MB/s, dan heatsink untuk performa optimal.",
+    "stock": 30,
+    "rating": 4.8
+  },
+  {
+    "id": 8,
+    "name": "Gaming Chair",
+    "price": 2500000,
+    "category": "Aksesoris",
+    "image": "/images/products/gaming-chair.jpg",
+    "description": "Kursi gaming ergonomis dengan lumbar support, adjustable armrest, dan material PU leather premium.",
+    "stock": 10,
+    "rating": 4.7
+  },
+  {
+    "id": 9,
+    "name": "Microphone USB",
+    "price": 750000,
+    "category": "Audio",
+    "image": "/images/products/microphone-usb.jpg",
+    "description": "Microphone USB condenser untuk streaming dan recording dengan pop filter dan shock mount included.",
+    "stock": 15,
+    "rating": 4.6
+  },
+  {
+    "id": 10,
+    "name": "Graphics Tablet",
+    "price": 1800000,
+    "category": "Elektronik",
+    "image": "/images/products/graphics-tablet.jpg",
+    "description": "Graphics tablet untuk digital art dengan 8192 pressure levels, wireless connectivity, dan battery-free pen.",
+    "stock": 8,
+    "rating": 4.8
+  },
+  {
+    "id": 11,
+    "name": "Wireless Earbuds",
+    "price": 550000,
+    "category": "Audio",
+    "image": "/images/products/wireless-earbuds.jpg",
+    "description": "Earbuds TWS dengan active noise cancellation, 30 jam battery life, dan IPX5 water resistance.",
+    "stock": 35,
+    "rating": 4.5
+  },
+  {
+    "id": 12,
+    "name": "Portable SSD 2TB",
+    "price": 3200000,
+    "category": "Elektronik",
+    "image": "/images/products/portable-ssd.jpg",
+    "description": "SSD eksternal portable dengan USB-C 3.2 Gen 2, kecepatan transfer hingga 1050MB/s, dan desain compact.",
+    "stock": 12,
+    "rating": 4.7
+  },
+  {
+    "id": 13,
+    "name": "RGB Mousepad XL",
+    "price": 250000,
+    "category": "Aksesoris",
+    "image": "/images/products/mousepad-rgb.jpg",
+    "description": "Mousepad gaming ukuran XL dengan RGB lighting, permukaan micro-textured, dan anti-slip rubber base.",
+    "stock": 40,
+    "rating": 4.3
+  },
+  {
+    "id": 14,
+    "name": "Capture Card 4K",
+    "price": 2800000,
+    "category": "Elektronik",
+    "image": "/images/products/capture-card.jpg",
+    "description": "Capture card untuk streaming dengan support 4K 60fps passthrough, zero latency, dan USB 3.0 connectivity.",
+    "stock": 6,
+    "rating": 4.9
+  },
+  {
+    "id": 15,
+    "name": "Studio Speakers",
+    "price": 3500000,
+    "category": "Audio",
+    "image": "/images/products/studio-speakers.jpg",
+    "description": "Studio monitor speakers dengan frequency response flat, 5 inch woofer, dan acoustic tuning controls.",
+    "stock": 7,
+    "rating": 4.8
+  }
+]
